@@ -28,7 +28,7 @@
     "require": {
         "php": ">=8.3",
         "nails/module-invoice": "dev-develop",
-        "stripe/stripe-php": "22.*"
+        "stripe/stripe-php": "23.*"
     },
     "require-dev": {
         "phpunit/phpunit": "^12.0",
